@@ -16,7 +16,7 @@ SQL부터 Python, 통계 분석, 공간 분석까지 데이터 분석을 공부�
 | [01. SQL](01_SQL) | 데이터 조회, 함수, 그룹 집계, 윈도우 함수, JOIN, 서브쿼리, 트랜잭션, ERD 설계 |
 | [02. Python](02_Python) | 기초 문법, 자료구조, 객체지향, DB 연동, OpenAPI 및 웹 데이터 수집 |
 | [03. 통계 분석](03_Statistic%20Basic) | 전처리, 시각화, 가설검정, EDA, 선형·로지스틱 회귀, 시계열 분석 |
-| [04. QGIS](04_QGIS%20%ED%99%9C%EC%9A%A9) | 단계 구분도, 좌표계, 공간 연산, 네트워크 분석, 지오코딩 |
+| [04. QGIS](05_QGIS%20%ED%99%9C%EC%9A%A9) | 단계 구분도, 좌표계, 공간 연산, 네트워크 분석, 지오코딩 |
 
 ## 🔍 주요 분석 실습
 
@@ -103,16 +103,16 @@ SQL부터 Python, 통계 분석, 공간 분석까지 데이터 분석을 공부�
 
 | LAB | 주제 |
 |---|---|
-| LAB-01 | [GIS 분석 시작하기](04_QGIS%20%ED%99%9C%EC%9A%A9/%5BLAB-01%5D%20GIS%20%EB%B6%84%EC%84%9D%20%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0) |
-| LAB-02 | [공간정보 데이터의 이해](04_QGIS%20%ED%99%9C%EC%9A%A9/%5BLAB-02%5D%20%EA%B3%B5%EA%B0%84%EC%A0%95%EB%B3%B4%20%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%9D%98%20%EC%9D%B4%ED%95%B4) |
-| LAB-03 | [속성 데이터의 이해](04_QGIS%20%ED%99%9C%EC%9A%A9/%5BLAB-03%5D%20%EC%86%8D%EC%84%B1%20%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%9D%98%20%EC%9D%B4%ED%95%B4) |
-| LAB-04 | [좌표계의 이해](04_QGIS%20%ED%99%9C%EC%9A%A9/%5BLAB-04%5D%20%EC%A2%8C%ED%91%9C%EA%B3%84%EC%9D%98%20%EC%9D%B4%ED%95%B4) |
-| LAB-05 | [Geo Processing (1)](04_QGIS%20%ED%99%9C%EC%9A%A9/%5BLAB-05%5D%20Geo%20Processing%20%281%29) |
-| LAB-06 | [Geo Processing (2)](04_QGIS%20%ED%99%9C%EC%9A%A9/%5BLAB-06%5D%20Geo%20Processing%20%282%29) |
-| LAB-07 | [Geo Processing (3)](04_QGIS%20%ED%99%9C%EC%9A%A9/%5BLAB-07%5D%20Geo%20Processing%20%283%29) |
-| LAB-08 | [네트워크분석 (1)](04_QGIS%20%ED%99%9C%EC%9A%A9/%5BLAB-08%5D%20%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC%EB%B6%84%EC%84%9D%20%281%29) |
-| LAB-09 | [네트워크분석 (2)](04_QGIS%20%ED%99%9C%EC%9A%A9/%5BLAB-09%5D%20%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC%EB%B6%84%EC%84%9D%20%282%29) |
-| LAB-10 | [GeoCoding](04_QGIS%20%ED%99%9C%EC%9A%A9/%5BLAB-10%5D%20GeoCoding) |
+| LAB-01 | [GIS 분석 시작하기](05_QGIS%20%ED%99%9C%EC%9A%A9/%5BLAB-01%5D%20GIS%20%EB%B6%84%EC%84%9D%20%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0) |
+| LAB-02 | [공간정보 데이터의 이해](05_QGIS%20%ED%99%9C%EC%9A%A9/%5BLAB-02%5D%20%EA%B3%B5%EA%B0%84%EC%A0%95%EB%B3%B4%20%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%9D%98%20%EC%9D%B4%ED%95%B4) |
+| LAB-03 | [속성 데이터의 이해](05_QGIS%20%ED%99%9C%EC%9A%A9/%5BLAB-03%5D%20%EC%86%8D%EC%84%B1%20%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%9D%98%20%EC%9D%B4%ED%95%B4) |
+| LAB-04 | [좌표계의 이해](05_QGIS%20%ED%99%9C%EC%9A%A9/%5BLAB-04%5D%20%EC%A2%8C%ED%91%9C%EA%B3%84%EC%9D%98%20%EC%9D%B4%ED%95%B4) |
+| LAB-05 | [Geo Processing (1)](05_QGIS%20%ED%99%9C%EC%9A%A9/%5BLAB-05%5D%20Geo%20Processing%20%281%29) |
+| LAB-06 | [Geo Processing (2)](05_QGIS%20%ED%99%9C%EC%9A%A9/%5BLAB-06%5D%20Geo%20Processing%20%282%29) |
+| LAB-07 | [Geo Processing (3)](05_QGIS%20%ED%99%9C%EC%9A%A9/%5BLAB-07%5D%20Geo%20Processing%20%283%29) |
+| LAB-08 | [네트워크분석 (1)](05_QGIS%20%ED%99%9C%EC%9A%A9/%5BLAB-08%5D%20%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC%EB%B6%84%EC%84%9D%20%281%29) |
+| LAB-09 | [네트워크분석 (2)](05_QGIS%20%ED%99%9C%EC%9A%A9/%5BLAB-09%5D%20%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC%EB%B6%84%EC%84%9D%20%282%29) |
+| LAB-10 | [GeoCoding](05_QGIS%20%ED%99%9C%EC%9A%A9/%5BLAB-10%5D%20GeoCoding) |
 
 </details>
 
